@@ -2,8 +2,9 @@
 
 Bienvenue sur le wiki de la plateforme Hercules!
 
-Le wiki comprend la documentation afin de comprendre comment utiliser la plateforme dans la section [Documentation usager](https://github.com/SamChaps/researchspace/wiki/Documentation-usager).
+Le wiki comprend les sections suivantes :
+* [Documentation usager](https://github.com/SamChaps/researchspace/wiki/Documentation-usager) : la documentation d'utilisation de la plateforme.
 
-Le wiki comprend la documentation afin de comprendre comment modifier la plateforme dans la section [Documentation développeur](https://github.com/SamChaps/researchspace/wiki/Documentation-d%C3%A9veloppeur).
+* [Documentation développeur](https://github.com/SamChaps/researchspace/wiki/Documentation-d%C3%A9veloppeur) : la documentation de modification de la plateforme.
 
-Le wiki comprend la documentation afin de comprendre les limites actuelles de la plateforme en termes d'utilisation et de développement dans la section [Limites](https://github.com/SamChaps/researchspace/wiki/Limites).
+* [Limites](https://github.com/SamChaps/researchspace/wiki/Limites) : la documentation des limites et contraintes actuelles de la plateforme.
