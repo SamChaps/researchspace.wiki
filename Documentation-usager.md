@@ -1,0 +1,1 @@
+La documentation de l'utilisation des fonctionnalités de la plateforme.

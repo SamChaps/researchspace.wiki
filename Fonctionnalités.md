@@ -1,1 +1,0 @@
-La documentation des fonctionnalités de la plateforme.
