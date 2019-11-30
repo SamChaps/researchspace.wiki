@@ -1,15 +1,20 @@
-La documentation de l'utilisation des fonctionnalités de la plateforme.
+### La documentation de l'utilisation des fonctionnalités de la plateforme.
 
-* Navigation (tableau de bord, administration, etc.)
-* Importation et exportation
-* Exploration d'une ontologie
-* Création de modèles de connaissance
-* Création de données sémantiques (formulaires, entités[formulaire, graphe])
- - Création de formulaires
- - Création d'entités
-  *** À partir de formulaires
-  *** À partir de graphes
-* Recherche d'entités (textuel, sémantique)
-* Création de récits sémantiques
-* Éditeur de requête SPARQL
-* Administration
+#### Navigation
+###### Page d'accueil
+###### Tableau de bord
+###### Barre de navigation
+#### Importation et exportation de données
+#### Exploration d'une ontologie
+#### Création de modèles de connaissance
+#### Création de données sémantiques
+###### Création de formulaires
+###### Création d'entités
+###### &nbsp;&nbsp;&nbsp;&nbsp; _À partir de formulaires_
+###### &nbsp;&nbsp;&nbsp;&nbsp; _À partir de graphes_
+#### Recherche d'entités
+###### Par mots clés
+###### Par conditions sémantiques
+#### Création de récits sémantiques
+#### Éditeur de requête SPARQL
+#### Administration
