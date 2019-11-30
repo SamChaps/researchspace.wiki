@@ -1,4 +1,3 @@
-# Documentation usager des fonctionnalités
 #### Navigation
 ###### &nbsp;&nbsp; Page d'accueil
 ###### &nbsp;&nbsp; Tableau de bord
