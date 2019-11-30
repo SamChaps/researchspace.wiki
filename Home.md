@@ -7,4 +7,4 @@ Le wiki comprend les sections suivantes :
 
 * [Documentation développeur](https://github.com/SamChaps/researchspace/wiki/Documentation-d%C3%A9veloppeur) : la documentation de modification de la plateforme.
 
-* [Limites](https://github.com/SamChaps/researchspace/wiki/Limites) : la documentation des limites et contraintes actuelles de la plateforme.
+* [Limites et contraintes](https://github.com/SamChaps/researchspace/wiki/Limites-et-contraintes) : la documentation des limites et contraintes actuelles de la plateforme.
