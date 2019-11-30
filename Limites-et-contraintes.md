@@ -1,0 +1,1 @@
+Les limites et contraintes de la plateforme d'un point de vue utilisateur et développeur.

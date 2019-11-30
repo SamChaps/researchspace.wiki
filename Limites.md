@@ -1,1 +1,0 @@
-Les limites de la plateforme d'un point de vue utilisateur et développeur.
