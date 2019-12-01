@@ -17,3 +17,10 @@ Cependant, si un utilisateur est sélectionné, il est alors possible de modifie
 ![création utilisateurs](https://github.com/SamChaps/researchspace/wiki/images/hercules_gestion_utilisateurs.jpg)
 
 ## Rôles
+Les rôles présentement définis, sont *admin*, *user* et *anon*.
+### Rôle *admin*
+
+### Rôle *user*
+
+### Rôle *anon*
+Ce rôle est attribué à tout utilisateur accédant à la plateforme sans s'être préalablement authentifié. Ces derniers ont donc accès aux pages qui relève pas de l'administration, notamment la page principale et le endpoint *SPARQL*. Ce rôle n'accorde que des droits d'écriture, mais pas de lecture. Les utilisateurs anonymes peuvent donc faire des requêtes et visionner les données mais ne peuvent en aucun cas les modifier.
