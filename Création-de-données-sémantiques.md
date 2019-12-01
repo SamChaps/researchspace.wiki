@@ -27,7 +27,19 @@ Une fois le bouton _Créer_ appuyé, vous serez en mesure de consulter le formul
 ![Confirmation de création](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_confirmation_creation.jpg)
 
 ## Création d'entités
+La section suivante détaillera la création d’entités à partir de formulaires ainsi que par graphes. Les deux méthodes nécessitent évidemment d’être connecté avec un compte utilisateurs permettant l’ajout de données.
 
 ### À partir de formulaires
+Une fois connecté avec votre compte utilisateur préférer, dirigez-vous dans le [tableau de bord](https://github.com/SamChaps/researchspace/wiki/Navigation#Tableau-de-bord) à l'aide de la [barre de navigation](https://github.com/SamChaps/researchspace/wiki/Navigation#Barre-de-navigation). Sur la page du tableau de bord, sélectionner, sous l’onglet Création et modification, Formulaires. Ensuite, sélectionner le formulaire à utiliser dans le but de créer l’entité désirée. À des fins de simplicité, l’exemple ci-dessous utilisera le formulaire créé dans l’exemple précédent.
+
+![Selection du formulaire](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_confirmation_creation.jpg)
+
+Une fois dans le formulaire, vous n'avez qu'à compléter les champs requis afin de procéder à la création de l'entité voulue. Sélectionner _Créer_ afin de confirmer la création.
+
+![Création d’une entité](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_de_donnees_marteau.jpg)
+
+Une fois confirmé, vous serez redirigé vers l’entité en question dans le but de permettre sa visualisation.
+
+![Exemple de marteau créé](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_de_donnees_marteau_exemple.jpg)
 
 ### À partir de graphes
