@@ -7,4 +7,4 @@
 #### [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
 #### [Permissions](https://github.com/SamChaps/researchspace/wiki/Accès-et-permissions)
 #### [Recherche sémantique](https://github.com/SamChaps/researchspace/wiki/Recherche-sémantique)
-#### [Assets et repo](https://github.com/SamChaps/researchspace/wiki/Assets-et-repo)
+#### [Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/Assets-et-repo)
