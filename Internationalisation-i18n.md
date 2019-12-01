@@ -4,7 +4,7 @@ Il est possible de supporter plusieurs langues d'affichage grâce à [i18n](http
 2. Ajouter les mots clés et leur mot traduits associés au fichier créé précédemment en suivant les conventions des fichiers de type .properties. (ex. `home=Home` pour l’anglais et `home=Accueil` pour le français)
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est important que les fichiers .properties partagent les mêmes mots clés puisque ceux-ci désignent le mot associé dans la langue voulue.
 3. Placer ensuite les fichiers .properties à la racine du _classpath_ du projet.
-    * &nbsp;&nbsp;&nbsp;&nbsp; Dans le cas de Researchspace et Hercules, les fichiers doivent êtres à la racine de `[projet]/metaphacts-platform/webapp/WEB-INF/classes/` (Voir [messages_fr.properties](https://github.com/SamChaps/researchspace/blob/hercules/metaphacts-platform/webapp/WEB-INF/classes/messages_fr.properties))
+    * &nbsp;&nbsp;&nbsp;&nbsp; Dans le cas de Researchspace et Hercules, les fichiers doivent êtres à la racine de `path/to/project/metaphacts-platform/webapp/WEB-INF/classes/` (Voir [messages_fr.properties](https://github.com/SamChaps/researchspace/blob/hercules/metaphacts-platform/webapp/WEB-INF/classes/messages_fr.properties))
 4. Les chaînes de caractères de l’application doivent ensuite être remplacés par les mots-clés définis dans les fichiers .properties tel que mentionné à l’étape 2.
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est possible d'utiliser le helper i18n dans les fichiers HTML (.html) à l'aide de la syntaxe suivante : `[[i18n "motClé" locale=(urlParam "preferredLanguage")]]`
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est possible d'utiliser le helper i18n dans les fichiers Handlebars (.hbs) à l'aide de la syntaxe suivante : `{{i18n "motClé" locale=(urlParam "preferredLanguage")}}`
