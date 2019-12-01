@@ -1,7 +1,7 @@
 La création de données sémantiques n’a jamais été aussi facile qu’avec Hercules. En effet, la plateforme est munie des outils de création de données suivante : 
 
 * [Création de formulaires](#création-de-formulaires)
-* [Création d'entités](#creation-dentites) 
+* [Création d'entités](#création-dentités) 
     * [À partir de formulaires](#a-partir-de-formulaires)
     * [À partir de graphes](#a-partir-de-graphes)
 
