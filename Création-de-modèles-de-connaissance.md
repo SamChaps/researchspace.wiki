@@ -6,3 +6,10 @@ Voici un exemple d'un modèle de connaissances propre à l'ontologie de la CIDOC
 
 ![modèle de connaissance](https://github.com/SamChaps/researchspace/wiki/images/hercules_modele_connaissances.jpg)
 
+Ce modèle nommé _Produit_ spécifie la façon de manipuler les données relatives à un évènement de production modélisé par l'ontologie de la CIDOC-CRM. Comme il est possible de le voir dans les champs _Insert Pattern_ et _Delete Pattern_, le modèle de connaissances _Produit_ spécifie une insertion des triplets suivants : 
+
+```
+$subject <http://www.cidoc-crm.org/cidoc-crm/P108i_was_produced_by> $value . 
+$value <http://www.cidoc-crm.org/cidoc-crm/P108_has_produced> $subject .
+```
+Une relation bidirectionnelle entre l'évènement de production et l'objet produit sera donc effectuée.
