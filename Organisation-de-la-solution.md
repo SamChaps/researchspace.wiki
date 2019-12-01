@@ -1,3 +1,4 @@
-## Templates
 
-## Pages
+## Page statique
+
+## Gabarit d'entitées 
