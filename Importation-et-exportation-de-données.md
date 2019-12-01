@@ -5,7 +5,10 @@ Une fois connecté avec votre compte utilisateur préférer, dirigez-vous dans l
 ![Données sémantiques](https://github.com/SamChaps/researchspace/wiki/images/hercules_tableau_donnees_semantiques.png)
 
 ## Importation
-
-
+![Importation de données](https://github.com/SamChaps/researchspace/wiki/images/hercules_importation_de_donnees.png)
 
 ## Exportation
+![Exportation de données](https://github.com/SamChaps/researchspace/wiki/images/hercules_exportation_de_donnees.png)
+
+## Suppression
+![Suppression de données](https://github.com/SamChaps/researchspace/wiki/images/hercules_suppression_de_donnees.png)
