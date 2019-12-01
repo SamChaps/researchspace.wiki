@@ -26,6 +26,8 @@ Une fois le bouton _Créer_ appuyé, vous serez en mesure de consulter le formul
 
 ![Confirmation de création](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_confirmation_creation.jpg)
 
+**N. B. :** Cette fonctionnalité est un outil permettant la création de formulaires de façon simple sans faire intervenir du développement. Il est aussi possible de faire de la création de formulaires supportant des cas plus complexes à l’aide de HTML, voir la [documentation développeur](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires). 
+
 ## Création d'entités
 La section suivante détaillera la création d’entités à partir de formulaires ainsi que par graphes. Les deux méthodes nécessitent évidemment d’être connecté avec un compte utilisateurs permettant l’ajout de données.
 
