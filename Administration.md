@@ -28,4 +28,4 @@ Ce rôle devrait être attribué aux autres utilisateurs de la plateforme. Ce r�
 Ce rôle est attribué à tout utilisateur accédant à la plateforme sans s'être préalablement authentifié. Ces derniers ont donc accès aux pages qui relève pas de l'administration, notamment la page principale et le endpoint *SPARQL*. Ce rôle n'accorde que des droits d'écriture, mais pas de lecture. Les utilisateurs anonymes peuvent donc faire des requêtes et visionner les données mais ne peuvent en aucun cas les modifier.
 
 ### Modification des rôles
-Il est possible d'ajouter des rôles ou bien d'en modifier des existants en modifiant la configuration de la plateforme. Cet aspect de la configuration est détaillé dans la documentation développeur.
+Il est possible d'ajouter des rôles ou bien d'en modifier des existants en modifiant la configuration de la plateforme. Cet aspect de la configuration est détaillé dans la section [Acces et Permissions](https://github.com/SamChaps/researchspace/wiki/Acc%C3%A8s-et-permissions) de la documentation développeur.
