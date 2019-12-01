@@ -7,16 +7,16 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 
 ![barre de navigation](https://github.com/SamChaps/researchspace/wiki/images/hercules_menu.jpg)
 
-L'élément [Démo](https://github.com/SamChaps/researchspace/wiki/Démo) de la barre permet d'accéder à la démonstration de l'ajout d'une entité par graphe et par formulaire.
+* [Démo](https://github.com/SamChaps/researchspace/wiki/Démo) permet d'accéder à la démonstration de l'ajout d'une entité par graphe et par formulaire.
 
-L'élément [Tableau de bord](#Tableau-de-bord) de la barre représente le point d'accès principale aux fonctionnalités de la plateforme pour les utilisateurs.
+* [Tableau de bord](#Tableau-de-bord) représente le point d'accès principale aux fonctionnalités de la plateforme pour les utilisateurs.
 
-L'élément [SPARQL](https://github.com/SamChaps/researchspace/wiki/%C3%89diteur-de-requ%C3%AAte-SPARQL) de la barre permet d'accéder à l'éditeur de requête SPARQL.
+* [SPARQL](https://github.com/SamChaps/researchspace/wiki/%C3%89diteur-de-requ%C3%AAte-SPARQL) permet d'accéder à l'éditeur de requête SPARQL.
 
-L'élément Compte de la barre permet d'accéder aux informations du compte de l'utilisateur et au menu Déconnexion.
+* Compte permet d'accéder aux informations du compte de l'utilisateur et au menu Déconnexion.
 
-L'élément identifié par la roue d'engrenage de la barre représente le point d'accès au menu des administrateurs.
+* La roue d'engrenage représente le point d'accès au menu des administrateurs.
 
-L'élément identifié par le point d'interrogation de la barre représente le point d'accès à la documentation de la plateforme.
+* Le point d'interrogation représente le point d'accès à la documentation.
 
-L'élément fr identifie la langue d'affichage choisie de la plateforme.
+* fr identifie la langue d'affichage choisie.
