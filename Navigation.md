@@ -3,6 +3,8 @@ La navigation au sein de la plateforme s'effectue principalement avec composante
 * [Page d'accueil](#Page-d-accueil) 
 * [Tableau de bord](#Tableau-de-bord)
 
+## Barre de navigation
+
 D'abord, la barre de navigation permet d'accéder aux sections principales de la plateforme. Voici une image illustrant la barre de navigation et les éléments qui la compose : 
 
 ![barre de navigation](https://github.com/SamChaps/researchspace/wiki/images/hercules_menu.jpg)
