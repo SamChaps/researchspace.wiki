@@ -14,13 +14,8 @@ Il est possible de supporter plusieurs langues d'affichage grâce à [i18n](http
     * &nbsp;&nbsp;&nbsp;&nbsp; Dans le cas de Researchspace et Hercules, les fichiers doivent êtres à la racine de `path/to/project/metaphacts-platform/webapp/WEB-INF/classes/` (Voir [messages_fr.properties](https://github.com/SamChaps/researchspace/blob/hercules/metaphacts-platform/webapp/WEB-INF/classes/messages_fr.properties))
 4. Les chaînes de caractères de l’application doivent ensuite être remplacés par les mots-clés définis dans les fichiers .properties tel que mentionné à l’étape 2.
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est possible d'utiliser le helper i18n dans les fichiers HTML (.html) à l'aide de la syntaxe suivante : `[[i18n "motClé" locale=(urlParam "preferredLanguage")]]`
-
 ![Exemple de code i18n HTML](https://github.com/SamChaps/researchspace/wiki/images/i18n_code_exemple_html.jpg)
-
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est possible d'utiliser le helper i18n dans les fichiers Handlebars (.hbs) à l'aide de la syntaxe suivante : `{{i18n "motClé" locale=(urlParam "preferredLanguage")}}`
-
 ![Exemple de code i18n hbs](https://github.com/SamChaps/researchspace/wiki/images/i18n_code_exemple_hbs.jpg)
-
     * La précision du _locale_ à l'aide de `urlParam "preferredLanguage"` permet d'utiliser la langue du fureteur web par défaut de l'utilisateur comme langage d'affichage.
-
 **N. B. :** Due à des limitations de la plateforme, l’utilisation du paramètre `urlParam "preferredLanguage"` ne fonctionne que lorsque celui-ci est employé dans les fichiers HTML. Pour le moment, les fichiers gabarit .hbs ne peuvent supporter qu’une seule langue d’affichage.
