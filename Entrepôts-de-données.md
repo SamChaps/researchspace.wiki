@@ -4,7 +4,7 @@ Plus d'information à ce sujet se trouve dans la documentation intégrée à l'a
 # Entrepôt par défaut
 
 # Entrepôt *assets*
-Cet entrepôt de données contient toutes les déclaration des [modèles de connaissance](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante devrait être utilisée par défaut:
+Cet entrepôt de données contient toutes les déclaration des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante devrait être utilisée par défaut:
 
 ```
 @prefix proxy: <http://www.openrdf.org/config/repository/proxy#> .
