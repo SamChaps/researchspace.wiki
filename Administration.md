@@ -12,6 +12,6 @@ La page Sécurité permet de visualiser la liste des utilisateurs de la platefor
 Si aucun utilisateur n'est sélectionné dans la liste montrée ci-haut, il est alors possible d'en créer un nouveau à l'aide du menu suivant situé plus bas sur la page:
 ![création utilisateurs](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_utilisateur.jpg)
 
-
 ## Gestion des utilisateurs
-Si un utilisateur est sélectionner, il est alors possible de modifier son mot de passe
+Cependant, si un utilisateur est sélectionné, il est alors possible de modifier son mot de passe, ses rôles, ou bien le supprimer à l'aide du menu suivant situé plus bas sur la page:
+![création utilisateurs](https://github.com/SamChaps/researchspace/wiki/images/hercules_gestion_utilisateurs.jpg)
