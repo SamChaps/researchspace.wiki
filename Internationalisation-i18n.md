@@ -8,4 +8,4 @@ Il est possible de supporter plusieurs langues d'affichage grâce à [i18n](http
 4. Les chaînes de caractères de l’application doivent ensuite être remplacés par les mots-clés définis dans les fichiers .properties tel que mentionné à l’étape 2.
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est possible d'utiliser le helper i18n dans les fichiers HTML (.html) à l'aide de la syntaxe suivante : `[[i18n "motClé" locale=(urlParam "preferredLanguage")]]`
     * &nbsp;&nbsp;&nbsp;&nbsp; Il est possible d'utiliser le helper i18n dans les fichiers Handlebars (.hbs) à l'aide de la syntaxe suivante : `{{i18n "motClé" locale=(urlParam "preferredLanguage")}}`
-    * La précision du _locale_ à l'aide de `urlParam "preferredLanguage"` permet d'utiliser la langue du fureteur web par défaut de l'utilisateur. 
+    * La précision du _locale_ à l'aide de `urlParam "preferredLanguage"` permet d'utiliser la langue du fureteur web par défaut de l'utilisateur comme langage d'affichage.
