@@ -9,7 +9,7 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 
 * [Démo](https://github.com/SamChaps/researchspace/wiki/Démo) permet d'accéder à la démonstration de l'ajout d'une entité par graphe et par formulaire.
 
-* [Tableau de bord](#Tableau-de-bord) représente le point d'accès principale aux fonctionnalités de la plateforme pour les utilisateurs.
+* [Tableau de bord](#Tableau-de-bord) représente le point d'accès principale aux fonctionnalités de la plateforme.
 
 * [SPARQL](https://github.com/SamChaps/researchspace/wiki/%C3%89diteur-de-requ%C3%AAte-SPARQL) permet d'accéder à l'éditeur de requête SPARQL.
 
