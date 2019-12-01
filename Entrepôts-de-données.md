@@ -1,3 +1,6 @@
+Les entrepôts de données peuvent être configurés 
+Plus d'information à ce sujet se trouve dans la documentation intégrée à l'adresse [http://localhost:10214/resource/Help:RepositoryManager](http://localhost:10214/resource/Help:RepositoryManager), lorsque le projet est déployé localement.
+
 # Entrepôt par défaut
 
 # Entrepôt *assets*
