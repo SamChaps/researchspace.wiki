@@ -22,3 +22,9 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 * Le point d'interrogation représente le point d'accès à la documentation.
 
 * fr identifie la langue d'affichage choisie.
+
+## Barre de navigation
+
+Ensuite, la page d'accueil permet d'effectuer une recherche sur l'entièreté des données de la plateforme. Voici une image illustrant la page d'accueil et sa barre de recherche : 
+
+![page d'accueil](https://github.com/SamChaps/researchspace/wiki/images/hercules_page_accueil.jpg)
