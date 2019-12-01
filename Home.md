@@ -1,4 +1,4 @@
-# HERCULES WIKI
+![Hercules Wiki](https://github.com/SamChaps/researchspace/wiki/images/hercules_wiki_logo.jpg)
 
 Bienvenue sur le wiki de la plateforme Hercules!
 
