@@ -1,7 +1,7 @@
 #### [Navigation](https://github.com/SamChaps/researchspace/wiki/Navigation)
+###### &nbsp;&nbsp;  [Barre de navigation](https://github.com/SamChaps/researchspace/wiki/Navigation#barre-de-navigation)
 ###### &nbsp;&nbsp; [Page d'accueil](https://github.com/SamChaps/researchspace/wiki/Navigation#page-daccueil)
-###### &nbsp;&nbsp; Tableau de bord
-###### &nbsp;&nbsp; Barre de navigation
+###### &nbsp;&nbsp; [Tableau de bord](https://github.com/SamChaps/researchspace/wiki/Navigation#tableau-de-bord)
 #### [Importation et exportation de données](https://github.com/SamChaps/researchspace/wiki/Importation-et-exportation-de-donn%C3%A9es)
 #### [Exploration d'une ontologie](https://github.com/SamChaps/researchspace/wiki/Exploration-d'une-ontologie)
 #### [Création de modèles de connaissance](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance)
