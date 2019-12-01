@@ -10,6 +10,7 @@
 ###### &nbsp;&nbsp; Création d'entités
 ###### &nbsp;&nbsp;&nbsp;&nbsp; _À partir de formulaires_
 ###### &nbsp;&nbsp;&nbsp;&nbsp; _À partir de graphes_
+#### [Démo](https://github.com/SamChaps/researchspace/wiki/Demo)
 #### [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s)
 ###### &nbsp;&nbsp; Par mots clés
 ###### &nbsp;&nbsp; Par conditions sémantiques
