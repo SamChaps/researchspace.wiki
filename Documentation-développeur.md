@@ -7,4 +7,4 @@
 #### [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
 #### [Permissions](https://github.com/SamChaps/researchspace/wiki/Accès-et-permissions)
 #### [Recherche sémantique](https://github.com/SamChaps/researchspace/wiki/Recherche-sémantique)
-#### [Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/Entrepots-Blazegraph)
+#### [Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/Entrepôts-Blazegraph)
