@@ -22,7 +22,7 @@ La page Définition des champs d’entrée du formulaire permet ensuite de préc
 
 ![Création des champs](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_creation_des_champs.jpg)
 
-Une fois le bouton _Suivant_ appuyé, vous serez en mesure de consulter le formulaire créé. La page _Formulaires_ affichera maintenant le nouveau formulaire que vous venez de créer.
+Une fois le bouton _Créer_ appuyé, vous serez en mesure de consulter le formulaire créé. La page _Formulaires_ affichera maintenant le nouveau formulaire que vous venez de créer.
 
 ![Confirmation de création](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_confirmation_creation.jpg)
 
