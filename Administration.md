@@ -17,7 +17,7 @@ Cependant, si un utilisateur est sélectionné, il est alors possible de modifie
 ![création utilisateurs](https://github.com/SamChaps/researchspace/wiki/images/hercules_gestion_utilisateurs.jpg)
 
 ## Rôles
-Les rôles présentement définis, sont *admin*, *user* et *anon*.
+Les rôles présentement définis sont *admin*, *user* et *anon*.
 ### Rôle *admin*
 Ce rôle est le rôle d'administrateur, ayant le plus haut niveau de permission. Il accorde la permission de tout faire et tout visionner.
 
