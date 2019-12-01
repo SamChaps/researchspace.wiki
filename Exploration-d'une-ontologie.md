@@ -2,4 +2,13 @@
 
 ![tableau de bord ontologies](https://github.com/SamChaps/researchspace/wiki/images/hercules_tableau_ontologies.jpg)
 
-Une fois dans la page _Ontologies_, il est possible de sélectionner l'ontologie que l'on souhaite explorer et visualiser.
+Une fois dans la page _Ontologies_, il est possible de sélectionner l'ontologie que l'on souhaite explorer et visualiser. Ensuite, il est possible d'explorer l'ontologie par classes, par propriétés, par entité instanciés par les classes, par diagrammes et aussi de visualiser l'ontologie par graphe avec l'onglet VOWL.
+
+image ici
+
+Après, il est aussi possible de voir la structure hiérarchique de l'ontologie en cliquant sur une des classes visibles. On peut y voir les sous-classes, les super-classes, les priopriétés ayant la classe pour domaine, les propriétés ayant la classe pour _range_.
+
+image ici
+
+Ainsi, il est facile d'analyser et d'explorer les ontologies importées dans la plateforme et de se familiariser avec les concepts apportés par celle-ci.
+
