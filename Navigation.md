@@ -23,7 +23,7 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 
 * _fr_ identifie la langue d'affichage choisie.
 
-## Barre de navigation
+## Page d'accueil
 
 Ensuite, la page d'accueil permet d'effectuer une recherche sur l'entièreté des données de la plateforme. Voici une image illustrant la page d'accueil et sa barre de recherche : 
 
