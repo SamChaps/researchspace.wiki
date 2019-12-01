@@ -19,8 +19,13 @@ Cependant, si un utilisateur est sélectionné, il est alors possible de modifie
 ## Rôles
 Les rôles présentement définis, sont *admin*, *user* et *anon*.
 ### Rôle *admin*
+Ce rôle est le rôle d'administrateur, ayant le plus haut niveau de permission. Il accorde la permission de tout faire et tout visionner.
 
 ### Rôle *user*
+Ce rôle devrait être attribué aux autres utilisateurs de la plateforme. Ce rôle accorde la permission de lecture des données, de modification des données ainsi qu'un accès restreint aux pages qui ne relève pas de l'administration.
 
 ### Rôle *anon*
 Ce rôle est attribué à tout utilisateur accédant à la plateforme sans s'être préalablement authentifié. Ces derniers ont donc accès aux pages qui relève pas de l'administration, notamment la page principale et le endpoint *SPARQL*. Ce rôle n'accorde que des droits d'écriture, mais pas de lecture. Les utilisateurs anonymes peuvent donc faire des requêtes et visionner les données mais ne peuvent en aucun cas les modifier.
+
+### Modification des rôles
+Il est possible d'ajouter des rôles ou bien d'en modifier des existants en modifiant la configuration de la plateforme. Cet aspect de la configuration est détaillé dans la documentation développeur.
