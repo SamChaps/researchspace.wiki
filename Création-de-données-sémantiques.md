@@ -1,1 +1,31 @@
-Création de données sémantiques
+La création de données sémantiques n’a jamais été aussi facile qu’avec Hercules. En effet, la plateforme est munie des outils de création de données suivante : 
+
+* [Création de formulaires](#creation-de-formulaires)
+* [Création d'entités](#creation-dentites) 
+    * [À partir de formulaires](#a-partir-de-formulaires)
+    * [À partir de graphes](#a-partir-de-graphes)
+
+## Création de formulaires
+Une fois connecté avec votre compte utilisateur préférer, dirigez-vous dans le [tableau de bord](https://github.com/SamChaps/researchspace/wiki/Navigation#Tableau-de-bord) à l'aide de la [barre de navigation](https://github.com/SamChaps/researchspace/wiki/Navigation#Barre-de-navigation). Sur la page du tableau de bord, sélectionner, sous l’onglet Création et modification, Formulaires. 
+
+![Création de formulaires](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_de_formulaires.jpg)
+
+De cet endroit, vous pourrez consulter les formulaires existants ou en créer des nouveaux grâce au bouton _Création d'un nouveau formulaire_.
+
+![Création d'un nouveau formulaire](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_creation_dun_nouveau_formulaire.jpg)
+
+Il est ensuite obligatoire de donner un nom au formulaire à créer et de préciser le type de l’entité que créera le formulaire. Évidemment, la sélection d’un type nécessite au préalable d’avoir importé une ontologie. Une fois les champs remplis, appuyer sur le bouton _Suivant_. 
+
+La page Définition des champs d’entrée du formulaire permet ensuite de préciser les champs que contiendra ledit formulaire. Une variété de choix de champ d’entrée sont disponibles, parmi ceux-ci l’on retrouve l’entrée textuelle, l’entrée de sélection, l’entrée de date, l’entrée de liste de choix ainsi que l’entrée de case à cocher. Il est aussi nécessaire d’expliciter, pour chaque entrée, le modèle de connaissance liant l’entité créer par le formulaire à l’entrée.
+
+![Création des champs](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_creation_des_champs.jpg)
+
+Une fois le bouton _Suivant_ appuyé, vous serez en mesure de consulter le formulaire créé. La page _Formulaires_ affichera maintenant le nouveau formulaire que vous venez de créer.
+
+![Confirmation de création](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_confirmation_creation.jpg)
+
+## Création d'entités
+
+### À partir de formulaires
+
+### À partir de graphes
