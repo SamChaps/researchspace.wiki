@@ -5,7 +5,7 @@
 # Entrepôt de test
 Cet entrepôt de données est utilisé pour entreposer les résultats des tests afin d'éviter de polluer les entrepôts principaux. La configuration suivante devrait être utilisée par défaut:
 
-`
+```
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix rep: <http://www.openrdf.org/config/repository#> .
 @prefix sail: <http://www.openrdf.org/config/sail#> .
@@ -21,4 +21,4 @@ Cet entrepôt de données est utilisé pour entreposer les résultats des tests 
         ]
     ];
   rdfs:label "testsrepository for platform." .
-`
+```
