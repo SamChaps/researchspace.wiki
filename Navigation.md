@@ -1,4 +1,4 @@
-La navigation au sein de la plateforme s'effectue principalement avec composantes visuelles suivantes : 
+La navigation au sein de la plateforme s'effectue principalement avec les composantes visuelles suivantes : 
 * [Barre de navigation](#Barre-de-navigation)
 * [Page d'accueil](#Page-d-accueil) 
 * [Tableau de bord](#Tableau-de-bord)
@@ -9,19 +9,19 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 
 ![barre de navigation](https://github.com/SamChaps/researchspace/wiki/images/hercules_menu.jpg)
 
-* [Démo](https://github.com/SamChaps/researchspace/wiki/Démo) permet d'accéder à la démonstration de l'ajout d'une entité par graphe et par formulaire.
+* [_Démo_](https://github.com/SamChaps/researchspace/wiki/Démo) permet d'accéder à la démonstration de l'ajout d'une entité par graphe et par formulaire.
 
-* [Tableau de bord](#Tableau-de-bord) représente le point d'accès principale aux fonctionnalités de la plateforme.
+* [_Tableau de bord_](#Tableau-de-bord) représente le point d'accès principale aux fonctionnalités de la plateforme.
 
-* [SPARQL](https://github.com/SamChaps/researchspace/wiki/%C3%89diteur-de-requ%C3%AAte-SPARQL) permet d'accéder à l'éditeur de requête SPARQL.
+* [_SPARQL_](https://github.com/SamChaps/researchspace/wiki/%C3%89diteur-de-requ%C3%AAte-SPARQL) permet d'accéder à l'éditeur de requête SPARQL.
 
-* Compte permet d'accéder aux informations du compte de l'utilisateur et au menu Déconnexion.
+* _Compte_ permet d'accéder aux informations du compte de l'utilisateur et au menu Déconnexion.
 
-* La roue d'engrenage représente le point d'accès au menu des administrateurs.
+* _La roue d'engrenage_ représente le point d'accès au menu des administrateurs.
 
-* Le point d'interrogation représente le point d'accès à la documentation.
+* _Le point d'interrogation_ représente le point d'accès à la documentation.
 
-* fr identifie la langue d'affichage choisie.
+* _fr_ identifie la langue d'affichage choisie.
 
 ## Barre de navigation
 
@@ -31,6 +31,14 @@ Ensuite, la page d'accueil permet d'effectuer une recherche sur l'entièreté de
 
 ## Tableau de bord
 
-Ensuite, le tableau de bord permet d'accéder aux fonctionnalités principales de la plateforme. Voici une image illustrant le tableau de bord  : 
+Ensuite, le tableau de bord permet d'accéder aux fonctionnalités principales de la plateforme. Voici une image du tableau de bord  : 
 
 ![tableau de bord](https://github.com/SamChaps/researchspace/wiki/images/hercules_tableau_bord.jpg)
+
+* La section _Activités récentes_ contient les dernières activités effectués par les utilisateurs dont l'ajout de formulaires, de modèles de connaissances, de récits sémantiques et d'images.
+
+* La section _Création et modification_ qui dirige vers les pages d'ajout de formulaires, d'ajout d'entité par graphe et de d'ajout de récits sémantiques.
+
+* La section _Données_ qui dirige vers les pages de téléchargement de données sémantiques, d'ajout de modèles de connaissances et d'images.
+
+* La section _Recherche et exploration_ qui dirige vers les pages d'ontologies, de recherche avancée et de navigation vers une entité par IRI.
