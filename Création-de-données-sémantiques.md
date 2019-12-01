@@ -16,6 +16,8 @@ De cet endroit, vous pourrez consulter les formulaires existants ou en créer de
 
 Il est ensuite obligatoire de donner un nom au formulaire à créer et de préciser le type de l’entité que créera le formulaire. Évidemment, la sélection d’un type nécessite au préalable d’avoir importé une ontologie. Une fois les champs remplis, appuyer sur le bouton _Suivant_. 
 
+![Sélection du nom du formulaire et du type d’entité à créer](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_creation.jpg)
+
 La page Définition des champs d’entrée du formulaire permet ensuite de préciser les champs que contiendra ledit formulaire. Une variété de choix de champ d’entrée sont disponibles, parmi ceux-ci l’on retrouve l’entrée textuelle, l’entrée de sélection, l’entrée de date, l’entrée de liste de choix ainsi que l’entrée de case à cocher. Il est aussi nécessaire d’expliciter, pour chaque entrée, le modèle de connaissance liant l’entité créer par le formulaire à l’entrée.
 
 ![Création des champs](https://github.com/SamChaps/researchspace/wiki/images/hercules_formulaire_creation_des_champs.jpg)
