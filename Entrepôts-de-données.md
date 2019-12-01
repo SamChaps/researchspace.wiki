@@ -2,7 +2,7 @@ Les entrepôts de données peuvent être configurés
 Plus d'information à ce sujet se trouve dans la documentation intégrée à l'adresse [http://localhost:10214/resource/Help:RepositoryManager](http://localhost:10214/resource/Help:RepositoryManager), lorsque le projet est déployé localement.
 
 # Entrepôt par défaut
-Cet entrepôt de données contient la majorité des données, notamment les ontologies, les métadonnées et les entités créées. La configuration suivante devrait être utilisée par défaut: 
+Cet entrepôt de données contient la majorité des données, notamment les ontologies, les métadonnées et les entités créées. La configuration suivante peut être utilisée: 
 
 ```
 @prefix mph: <http://www.metaphacts.com/ontologies/platform/repository#> .
@@ -23,7 +23,7 @@ Cet entrepôt de données contient la majorité des données, notamment les onto
 ```
 
 # Entrepôt *assets*
-Cet entrepôt de données contient toutes les déclaration des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante devrait être utilisée par défaut:
+Cet entrepôt de données contient toutes les déclaration des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante peut être utilisée:
 
 ```
 @prefix proxy: <http://www.openrdf.org/config/repository/proxy#> .
@@ -43,7 +43,7 @@ Cet entrepôt de données contient toutes les déclaration des [modèles de conn
 Cette configuration indique
 
 # Entrepôt de test
-Cet entrepôt de données est utilisé pour entreposer les résultats des tests afin d'éviter de polluer les entrepôts principaux. La configuration suivante devrait être utilisée par défaut:
+Cet entrepôt de données est utilisé pour entreposer les résultats des tests afin d'éviter de polluer les entrepôts principaux. La configuration suivante peut être utilisée:
 
 ```
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
