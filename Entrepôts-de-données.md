@@ -40,7 +40,7 @@ Cet entrepôt de données contient toutes les déclaration des [modèles de conn
   rdfs:label "assetsrepository for platform." .
 ```
 
-Cette configuration indique
+Cette configuration indique que l'entrepôt de données *assets* réfère à l'entrepôt de données par défaut. Ainsi, toutes requêtes à cet entrepôt de données, soit par le point d'accès SPARQL où un `semantic-context`, seront plutôt faites contre l'entrepôt de données par défaut. Il pourrait être préférable de séparer ces deux entrepôts afin de garder les [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) séparés du reste des données. Il est à noter qu'un tel changement nécessiterait d'apporter des changements à l'[outil de création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-formulaires), qui fait des requêtes contre l'entrepôt par défaut pour aller récupérer les [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance).
 
 # Entrepôt de test
 Cet entrepôt de données est utilisé pour entreposer les résultats des tests afin d'éviter de polluer les entrepôts principaux. La configuration suivante peut être utilisée:
