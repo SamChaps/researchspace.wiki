@@ -28,3 +28,9 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 Ensuite, la page d'accueil permet d'effectuer une recherche sur l'entièreté des données de la plateforme. Voici une image illustrant la page d'accueil et sa barre de recherche : 
 
 ![page d'accueil](https://github.com/SamChaps/researchspace/wiki/images/hercules_page_accueil.jpg)
+
+## Tableau de bord
+
+Ensuite, le tableau de bord permet d'accéder aux fonctionnalités principales de la plateforme. Voici une image illustrant le tableau de bord  : 
+
+![tableau de bord](https://github.com/SamChaps/researchspace/wiki/images/hercules_tableau_bord.jpg)
