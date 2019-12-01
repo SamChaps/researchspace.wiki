@@ -13,5 +13,5 @@ Si aucun utilisateur n'est sélectionné dans la liste montrée ci-haut, il est 
 ![création utilisateurs](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_utilisateur.jpg)
 
 ## Gestion des utilisateurs
-Cependant, si un utilisateur est sélectionné, il est alors possible de modifier son mot de passe, ses rôles, ou bien le supprimer à l'aide du menu suivant situé plus bas sur la page:
+Cependant, si un utilisateur est sélectionné, il est alors possible de modifier son mot de passe, ses rôles, ou bien le supprimer. La figure suivante illustre le menu de gestion d'un utilisateur pour l'utilisateur sélectionné *admin*:
 ![création utilisateurs](https://github.com/SamChaps/researchspace/wiki/images/hercules_gestion_utilisateurs.jpg)
