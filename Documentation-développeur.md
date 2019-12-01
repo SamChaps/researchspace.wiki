@@ -3,7 +3,6 @@
 ###### Templates
 ###### Pages
 #### [Internationalisation i18n](https://github.com/SamChaps/researchspace/wiki/Internationalisation-i18n)
-#### [Handlebars et Templates](https://github.com/SamChaps/researchspace/wiki/Handlebars-et-Templates)
 #### [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
 #### [Permissions](https://github.com/SamChaps/researchspace/wiki/Permissions)
 #### [Recherche sémantique](https://github.com/SamChaps/researchspace/wiki/Recherche-sémantique)
