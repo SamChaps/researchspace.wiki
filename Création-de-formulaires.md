@@ -1,1 +1,2 @@
-Création de formulaires
+# Représentation d'un formulaire
+Lorsqu'un formulaire est créé par l'[outil de création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#cr%C3%A9ation-de-formulaires), une représentation sous forme de métadata est créée et sauvegarder dans l'entrepôt blazegraph par défaut. Une représentation par graphe lié généré à partir de l'ontologie de métadata situé dans le répertoire relatif à la racine du projet: `researchspace\ontologies\hercules_meta.owl`
