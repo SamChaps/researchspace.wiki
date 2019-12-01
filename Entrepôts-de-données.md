@@ -1,6 +1,7 @@
 # Entrepôt par défaut
 
 # Entrepôt *assets*
+Cet entrepôt de données contient toutes les déclaration des [modèles de connaissance]().
 
 # Entrepôt de test
 Cet entrepôt de données est utilisé pour entreposer les résultats des tests afin d'éviter de polluer les entrepôts principaux. La configuration suivante devrait être utilisée par défaut:
