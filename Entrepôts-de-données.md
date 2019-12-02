@@ -1,7 +1,7 @@
 Les entrepôts de données peuvent être configurés 
 Plus d'information à ce sujet se trouve dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Repositories Configuration*
 
-# Entrepôt par défaut
+## Entrepôt par défaut
 Cet entrepôt de données contient la majorité des données, notamment les ontologies, les métadonnées et les entités créées. La configuration suivante peut être utilisée: 
 
 ```
