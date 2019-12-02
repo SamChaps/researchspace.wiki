@@ -1,0 +1,8 @@
+La page de [création d'entités à partir de graphes](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-graphes) utilise la composante [Ontodia](https://github.com/metaphacts/ontodia) de  Metaphacts qui permet de visualiser et de créer des entités et des liens entre ceux-ci. 
+
+Cette page est présentement spécifique à la création d'entité de type `Chose matérielle`. Cette page dépend aussi grandement des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) présents sur la plateforme puisqu'[Ontodia](https://github.com/metaphacts/ontodia) utilise ces [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) afin de proposer les différents liens possibles.
+
+Pour chaque type d'entité à supporter, il est nécessaire de créer un formulaire sémantique `<semantic-form>`. Ce formulaire sémantique définit comment les entités de ce type doivent se faire créer. Le formulaire doit comprendre un élément `<ontodia-entity-metadata>` qui défini l'iri du type de l'entité, l'iri du [modèle de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) du label et l'iri du [modèle de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) du type.
+
+Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée), notamment dans la section _Ontodia Diagram Component_.
+

@@ -7,3 +7,5 @@ Une fois connecté avec votre compte utilisateur préférer, dirigez-vous dans l
 Une fois sur cette page, vous serrez en mesure de personnaliser vos requêtes ainsi que de les visualiser. 
 
 ![sparql](https://github.com/SamChaps/researchspace/wiki/images/hercules_sparql.jpg)
+
+Plus d'informations à ce sujet se trouve dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section _Working with Data_. 
