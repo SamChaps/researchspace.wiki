@@ -1,9 +1,9 @@
 La recherche d'entités au sein de la plateforme s'effectue principalement à l'aide des trois catégories suivantes : 
-* [Par IRI](#Par-IRI)
-* [Par mots clés](#Par-mots-clés) 
-* [Par conditions sémantiques](#Par-conditions-sémantiques)
+* [Recherche d'entités par IRI](#Par-IRI)
+* [Recherche d'entités par mots clés](#Par-mots-clés) 
+* [Recherche d'entités par conditions sémantiques](#Par-conditions-sémantiques)
 
-## Par IRI
+## Recherche d'entités par IRI
 Voici comment accéder à la recherche par IRI à partir de la page _Tableau de bord_ : 
 
 ![par iri](https://github.com/SamChaps/researchspace/wiki/images/hercules_recherche_iri.jpg)
@@ -12,7 +12,7 @@ Maintenant, une fois sur page, il suffit de connaître le IRI de l'entité dési
 
 ![naviguer iri](https://github.com/SamChaps/researchspace/wiki/images/hercules_naviguer_ressource.jpg)
 
-## Par mots clés
+## Recherche d'entités par mots clés
 Voici comment accéder à la recherche par mots clés à partir de la barre de navigation de la plateforme : 
 
 ![par mots clés](https://github.com/SamChaps/researchspace/wiki/images/hercules_recherche_simple.jpg)
@@ -21,7 +21,7 @@ Maintenant, une fois sur la page d'accueil, il suffit d'écrire les mots clés a
 
 ![mots clés](https://github.com/SamChaps/researchspace/wiki/images/hercules_mots_cles.jpg)
 
-## Par conditions sémantiques
+## Recherche d'entités par conditions sémantiques
 Voici comment accéder à la recherche par conditions sémantiques à partir de la page _Tableau de bord_ :
  
 ![par conditions sémantiques](https://github.com/SamChaps/researchspace/wiki/images/hercules_recherche_avancee.jpg)
