@@ -3,7 +3,7 @@ La création de formulaires peut s'effectuer des deux façons suivantes:
     * [Représentation d'un formulaire](#représentation-dun-formulaire) 
     * [Création du formulaire](#création-du-formulaire) 
     * [Affichage du formulaire](#affichage-dun-formulaire) 
-* [Création manuelle de formulaires par _HTML](#création-manuelle-de-formulaire-par-html) 
+* [Création manuelle de formulaires par _HTML_](#création-manuelle-de-formulaires-par-html) 
 
 ## Outil de création de formulaires
 Un outil a été développé afin de faciliter la création de formulaires sans devoir développer un formulaire sous format *HTML*. Les détails de son utilisation sont détaillés la section [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#cr%C3%A9ation-de-formulaires) de la documentation usager.
