@@ -9,7 +9,7 @@
 ###### &nbsp;&nbsp;  [Rôles](https://github.com/SamChaps/researchspace/wiki/Permissions#r%C3%B4les)
 
 #### [Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es)
-###### &nbsp;&nbsp;  [Entrepôts de données par défaut](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es#entrep%C3%B4t-par-d%C3%A9faut)
+###### &nbsp;&nbsp;  [Entrepôts par défaut](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es#entrep%C3%B4t-par-d%C3%A9faut)
 ###### &nbsp;&nbsp;  [Entrepôt _assets_](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es#entrep%C3%B4t-assets)
 ###### &nbsp;&nbsp;  [Entrepôt de test](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es#entrep%C3%B4t-de-test)
 
