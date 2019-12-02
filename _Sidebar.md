@@ -2,7 +2,7 @@
 
 #### [Documentation usager](https://github.com/SamChaps/researchspace/wiki/Documentation-usager)
 ###### &nbsp;&nbsp; [Navigation](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#navigation)
-###### &nbsp;&nbsp; [Gestion de données](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#gestion-des-données)
+###### &nbsp;&nbsp; [Gestion des données](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#gestion-des-données)
 ###### &nbsp;&nbsp; [Ontologie](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#exploration-dune-ontologie)
 ###### &nbsp;&nbsp; [Modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#création-de-modèles-de-connaissance)
 ###### &nbsp;&nbsp; [Données sémantiques](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#création-de-données-sémantiques)
