@@ -1,14 +1,14 @@
 L'organisation de la solution peut être résumée selon les éléments suivants:
 
-* [Hierarchie des fichiers](#hierarchie-des-fichiers)
+* [Hiérarchie des fichiers](#hiérarchie-des-fichiers)
 * [Pages de l'application](#pages-de-lapplication)
     * [Espaces de noms](#espaces-de-noms)
     * [Pages statiques](#pages-statiques)
     * [Pages gabarits](#pages-gabarits)
 
-## Hierarchie des fichiers
+## Hiérarchie des fichiers
 
-Les fichiers importants au développement de l'application se situe dams le répertoire `/path/to/project/researchspace/app`. La hierarchie de ces fichiers est expliquée dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Development and Bundling of "Apps"*.
+Les fichiers importants au développement de l'application se situe dams le répertoire `/path/to/project/researchspace/app`. La hiérarchie de ces fichiers est expliquée dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Development and Bundling of "Apps"*.
 
 ## Pages de l'application
 
