@@ -5,7 +5,7 @@
 ###### &nbsp;&nbsp; [Gestion des données](https://github.com/SamChaps/researchspace/wiki/Gestion-des-données)
 ###### &nbsp;&nbsp; [Ontologie](https://github.com/SamChaps/researchspace/wiki/Exploration-d'une-ontologie)
 ###### &nbsp;&nbsp; [Modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Création-de-modèles-de-connaissance)
-###### &nbsp;&nbsp; [Données sémantiques](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#création-de-données-sémantiques)
+###### &nbsp;&nbsp; [Données sémantiques](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques)
 ###### &nbsp;&nbsp; [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#recherche-dentités)
 ###### &nbsp;&nbsp; [Récits sémantiques](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#création-de-récits-sémantiques)
 ###### &nbsp;&nbsp; [SPARQL](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#Éditeur-de-requête-sparql)
