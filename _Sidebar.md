@@ -1,7 +1,7 @@
 # [Accueil](https://github.com/SamChaps/researchspace/wiki/Accueil)
 
 #### [Documentation usager](https://github.com/SamChaps/researchspace/wiki/Documentation-usager)
-###### &nbsp;&nbsp; [Importation et exportation](https://github.com/SamChaps/researchspace/wiki/Importation-et-exportation-de-donn%C3%A9es)
+###### &nbsp;&nbsp; [Importation, Exportation et Suppression de données (https://github.com/SamChaps/researchspace/wiki/Importation,-Exportation-et-Suppression-de-données)
 ###### &nbsp;&nbsp; [Ontologies](https://github.com/SamChaps/researchspace/wiki/Exploration-d'une-ontologie)
 ###### &nbsp;&nbsp; [Modèles de connaissance](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance)
 ###### &nbsp;&nbsp; [Données sémantiques](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques)
