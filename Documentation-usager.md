@@ -12,9 +12,9 @@
 ###### &nbsp;&nbsp; [Démo : Création d’un objet fabriqué par l’homme](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#démo-création-dun-objet-fabriqué-par-lhomme)
 
 #### [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s)
-###### &nbsp;&nbsp; [Par IRI](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#Par-IRI)
-###### &nbsp;&nbsp; [Par mots clés](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#Par-mots-clés)
-###### &nbsp;&nbsp; [Par conditions sémantiques](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#Par-conditions-sémantiques)
+###### &nbsp;&nbsp; [Recherche d'entités par IRI](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#recherche-dentit%C3%A9s-par-iri)
+###### &nbsp;&nbsp; [Recherche d'entités par mots clés](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#recherche-dentit%C3%A9s-par-mots-cl%C3%A9s)
+###### &nbsp;&nbsp; [Recherche d'entités par conditions sémantiques](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#recherche-dentités-par-conditions-sémantiques)
 #### [Création de récits sémantiques](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-r%C3%A9cits-s%C3%A9mantiques)
 #### [Éditeur de requête SPARQL](https://github.com/SamChaps/researchspace/wiki/%C3%89diteur-de-requ%C3%AAte-SPARQL)
 #### [Administration](https://github.com/SamChaps/researchspace/wiki/Administration)
