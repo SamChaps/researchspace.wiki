@@ -1,6 +1,7 @@
 Initialement, les trois entrepôts suivants sont définis:
-* [Utilisateurs](#utilisateurs)
-* [Rôles](#rôles) 
+* [Entrepôt par défaut](#entrepôt-par-défaut)
+* [Entrepôt _assets_](#entrepôt-assets) 
+* [Entrepôt de test](#entrepôt-de-test) 
 
 Ces entrepôts de données peuvent être configurés par le biais de l'interface utilisateur. L'image suivante indique comment y parvenir:
 IMAGE
