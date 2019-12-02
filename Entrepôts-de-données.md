@@ -1,7 +1,8 @@
-Les entrepôts de données peuvent être configurés 
-Plus d'information à ce sujet se trouve dans la documentation intégrée à l'adresse [http://localhost:10214/resource/Help:RepositoryManager](http://localhost:10214/resource/Help:RepositoryManager), lorsque le projet est déployé localement.
+## Configuration
+Les entrepôts de données peuvent être configurés par le biais de l'interface utilisateur
+Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Repositories Configuration*
 
-# Entrepôt par défaut
+### Entrepôt par défaut
 Cet entrepôt de données contient la majorité des données, notamment les ontologies, les métadonnées et les entités créées. La configuration suivante peut être utilisée: 
 
 ```
@@ -22,7 +23,7 @@ Cet entrepôt de données contient la majorité des données, notamment les onto
 
 ```
 
-# Entrepôt *assets*
+### Entrepôt *assets*
 Cet entrepôt de données contient toutes les déclaration des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante peut être utilisée:
 
 ```
@@ -42,7 +43,7 @@ Cet entrepôt de données contient toutes les déclaration des [modèles de conn
 
 Cette configuration indique que l'entrepôt de données *assets* réfère à l'entrepôt de données par défaut. Ainsi, toutes requêtes à cet entrepôt de données, soit par le point d'accès SPARQL où un `semantic-context`, seront plutôt faites contre l'entrepôt de données par défaut. Il pourrait être préférable de séparer ces deux entrepôts afin de garder les [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) séparés du reste des données. Il est à noter qu'un tel changement nécessiterait d'apporter des changements à l'[outil de création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-formulaires), qui fait des requêtes contre l'entrepôt par défaut pour aller récupérer les [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance).
 
-# Entrepôt de test
+### Entrepôt de test
 Cet entrepôt de données est utilisé pour entreposer les résultats des tests afin d'éviter de polluer les entrepôts principaux. La configuration suivante peut être utilisée:
 
 ```

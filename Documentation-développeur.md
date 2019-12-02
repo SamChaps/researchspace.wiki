@@ -1,9 +1,8 @@
 #### [Documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée)
 #### [Organisation de la solution](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution)
-###### Templates
-###### Pages
 #### [Internationalisation i18n](https://github.com/SamChaps/researchspace/wiki/Internationalisation-i18n)
 #### [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
 #### [Permissions](https://github.com/SamChaps/researchspace/wiki/Permissions)
 #### [Recherche sémantique](https://github.com/SamChaps/researchspace/wiki/Recherche-sémantique)
 #### [Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es)
+#### [Création de données par graphe](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-par-graphe)

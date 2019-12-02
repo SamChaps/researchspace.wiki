@@ -1,10 +1,10 @@
 ## Hierarchie des fichiers
 
-Les fichiers importants au développement de l'application se situe à `/path/to/project/researchspace/app`. La hierarchie de ces fichiers est expliquée dans la documentation de ResearchSpace à l'adresse  [http://localhost:10214/resource/Help:Apps](http://localhost:10214/resource/Help:Apps) lorsque le projet est déployé localement.
+Les fichiers importants au développement de l'application se situe à `/path/to/project/researchspace/app`. La hierarchie de ces fichiers est expliquée dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Development and Bundling of "Apps"*.
 
 ## Page de l'application
 
-Les pages de l'applications doivent se situer à `/path/to/project/researchspace/app/data/templates/`. Les noms de pages doivent être sous la forme d'un URI encodé en utilisant l'encodage en pourcent pour les URL. Par exemple, le fichier `http%253A%252F%252Fwww.hercules.gouv.qc.ca%252Fresource%252FStart.html` représente la page qui sera 
+Les pages de l'application doivent se situer dans le répertoire `/path/to/project/researchspace/app/data/templates/`. Les noms de pages doivent être sous la forme d'un URI encodé en utilisant l'encodage en pourcent pour les URL. Par exemple, le fichier `http%3A%2F%2Fwww.hercules.gouv.qc.ca%2Fresource%2FStart.html` représente la page qui sera affichée lorsque l'utilisateur accède à l'url `http://www.hercules.gouv.qc.ca/resource/Start.html`. 
 
 Tout d'abord, il est nécessaire de comprendre le principe d'_entité_. 
 
