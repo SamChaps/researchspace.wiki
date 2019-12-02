@@ -1,6 +1,6 @@
 ## Hierarchie des fichiers
 
-Les fichiers importants au développement de l'application se situe à `/path/to/project/researchspace/app`. La hierarchie de ces fichiers est expliquée dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Development and Bundling of "Apps"*.
+Les fichiers importants au développement de l'application se situe dams le répertoire `/path/to/project/researchspace/app`. La hierarchie de ces fichiers est expliquée dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Development and Bundling of "Apps"*.
 
 ## Page de l'application
 
