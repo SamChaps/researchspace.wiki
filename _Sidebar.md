@@ -8,7 +8,7 @@
 ###### &nbsp;&nbsp; [Données sémantiques](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques)
 ###### &nbsp;&nbsp; [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entités)
 ###### &nbsp;&nbsp; [Récits sémantiques](https://github.com/SamChaps/researchspace/wiki/Création-de-récits-sémantiques)
-###### &nbsp;&nbsp; [SPARQL](https://github.com/SamChaps/researchspace/wiki/Documentation-usager#Éditeur-de-requête-sparql)
+###### &nbsp;&nbsp; [SPARQL](https://github.com/SamChaps/researchspace/wiki/Éditeur-de-requête-SPARQL)
 ###### &nbsp;&nbsp; [Administration](https://github.com/SamChaps/researchspace/wiki/Administration)
 
 #### [Documentation développeur](https://github.com/SamChaps/researchspace/wiki/Documentation-d%C3%A9veloppeur)
