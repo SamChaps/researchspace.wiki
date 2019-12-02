@@ -7,7 +7,7 @@ Cette fonctionnalité démontre la capacité qu’à la plateforme à utiliser d
 
 L’onglet _Informations générales_ permet de saisir les informations de base concernant.
 
-![Démo onglet Informations générales](https://github.com/SamChaps/researchspace/wiki/images/hercules_demo_formulaire_informations_generales.jpg)
+![Démo onglet Informations générales](https://github.com/SamChaps/researchspace/wiki/images/hercules_demo_formulaire_informations_generale.jpg)
 
 L’onglet _Composant_, quant à elle, permet l’ajout de composantes formant l’objet.
 
