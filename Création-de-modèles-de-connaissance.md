@@ -13,3 +13,5 @@ $subject <http://www.cidoc-crm.org/cidoc-crm/P108i_was_produced_by> $value .
 $value <http://www.cidoc-crm.org/cidoc-crm/P108_has_produced> $subject .
 ```
 Une relation bidirectionnelle entre l'évènement de production et l'objet produit sera donc effectuée lors de l'utilisation de ce modèle de connaissances dans un graphe ou dans un formulaire.
+
+Plus d'informations à ce sujet se trouve dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Input / Authoring Components*. 
