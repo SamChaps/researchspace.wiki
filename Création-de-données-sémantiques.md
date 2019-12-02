@@ -82,10 +82,12 @@ Pour finaliser l'ajout du nouveau lien, il suffit de remplir le formulaire compr
 
 Pour conclure l'exemple, en suivant les mêmes étapes, l'entité `Manche` sera créée. Lors que le travail est teminé, toutes les données doivent être sauvegardé en cliquant sur le bouton correspondant.
 
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/9.png)
+![Sauvegarde, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/9.png)
 
 Maintenant, sur la page de la nouvelle entité créée `Hache`, il est possible de voir les nouveaux liens créés. 
 
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/10.png)
+![Nouvelle entité créée, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/10.png)
 
+De plus, sur la page de _Graphes_, il est possible d'utiliser des entités existentes en cliquant sur le type de l'entité et en la glissant à partir de la section des instances vers la zone de travail.
 
+![Utilisation d'entités existentes, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/11.png)
