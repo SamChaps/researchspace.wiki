@@ -19,7 +19,7 @@ Il est possible de supporter plusieurs langues d'affichage grâce à [i18n](http
 ![Exemple de code i18n hbs](https://github.com/SamChaps/researchspace/wiki/images/i18n_code_exemple_hbs.jpg)
     * La précision du _locale_ à l'aide de `urlParam "preferredLanguage"` permet d'utiliser la langue du fureteur web par défaut de l'utilisateur comme langage d'affichage.
 
-        **N. B. :** Due à des limitations de la plateforme, l’utilisation du paramètre `urlParam "preferredLanguage"` ne fonctionne que lorsque celui-ci est employé dans les fichiers HTML. Pour le moment, les fichiers gabarit .hbs ne peuvent supporter qu’une seule langue d’affichage. Voir le problème [Support i18n pour les .hbs](https://github.com/SamChaps/researchspace/issues/6)
+        **N. B. :** Due à des limitations de la plateforme, l’utilisation du paramètre `urlParam "preferredLanguage"` ne fonctionne que lorsque celui-ci est employé dans les fichiers HTML. Pour le moment, les fichiers gabarit .hbs ne peuvent supporter qu’une seule langue d’affichage. Voir le problème [Support i18n pour les .hbs #6](https://github.com/SamChaps/researchspace/issues/6)
 
 Afin de permettre le changement de langue, il est possible d’utiliser la balise HTML `mp-user-language-switch` et de préciser les langues d’affichage disponible. Voici un exemple du code ainsi que de l’apparence de menu de sélection de langue : 
 ![Exemple de code i18n](https://github.com/SamChaps/researchspace/wiki/images/i18n_code_dropdown.jpg)
