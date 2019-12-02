@@ -7,7 +7,6 @@
 #### [Création de modèles de connaissance](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance)
 #### [Création de données sémantiques](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques)
 ###### &nbsp;&nbsp; [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-de-formulaires)
-###### &nbsp;&nbsp; [Création d'entités](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités)
 ###### &nbsp;&nbsp; [Création d'entités à partir de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-formulaires)
 ###### &nbsp;&nbsp; [Création d'entités à partir de graphes](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-graphes)
 #### [Démo](https://github.com/SamChaps/researchspace/wiki/Démo)
