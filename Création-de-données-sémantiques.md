@@ -48,16 +48,16 @@ Une fois confirmé, vous serez redirigé vers l’entité en question dans le bu
 
 Une fois connecté avec votre compte utilisateur préférer, dirigez-vous dans le [tableau de bord](https://github.com/SamChaps/researchspace/wiki/Navigation#Tableau-de-bord) à l'aide de la [barre de navigation](https://github.com/SamChaps/researchspace/wiki/Navigation#Barre-de-navigation). Sur la page du tableau de bord, sélectionner, sous l’onglet Création et modification, _Graphes_.
 
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/0.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/1.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/2.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/3.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/4.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/5.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/6.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/7.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/8.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/9.jpg)
-![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/10.jpg)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/0.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/1.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/2.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/3.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/4.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/5.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/6.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/7.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/8.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/9.png)
+![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/10.png)
 
 
