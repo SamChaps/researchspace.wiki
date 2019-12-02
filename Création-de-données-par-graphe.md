@@ -1,1 +1,1 @@
-# Création de données par graphe
+[Création d'entités à partir de graphes](#création-dentités-à-partir-de-graphes)
