@@ -80,7 +80,7 @@ Pour finaliser l'ajout du nouveau lien, il suffit de remplir le formulaire compr
 
 ![Ajout d'un nouveau lien vers une entité existente, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/7.png)
 
-Pour conclure l'exemple, en suivant les mêmes étapes, l'entité `Manche` sera créée.
+Pour conclure l'exemple, en suivant les mêmes étapes, l'entité `Manche` sera créée. Lors que le travail est teminé, toutes les données doivent être sauvegardé en cliquant sur le bouton correspondant.
 
 ![Tableau de bord, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/9.png)
 
