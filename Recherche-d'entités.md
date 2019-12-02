@@ -1,7 +1,7 @@
 La recherche d'entités au sein de la plateforme s'effectue principalement à l'aide des trois catégories suivantes : 
 * [Recherche d'entités par IRI](#recherche-dentit%C3%A9s-par-iri)
 * [Recherche d'entités par mots clés](#recherche-dentit%C3%A9s-par-mots-cl%C3%A9s) 
-* [Recherche d'entités par conditions sémantiques](#Par-conditions-sémantiques)
+* [Recherche d'entités par conditions sémantiques](#recherche-dentités-par-conditions-sémantiques)
 
 ## Recherche d'entités par IRI
 Voici comment accéder à la recherche par IRI à partir de la page _Tableau de bord_ : 
