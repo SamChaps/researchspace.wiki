@@ -1,7 +1,7 @@
 #### [Documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée)
 
 #### [Organisation de la solution](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution)
-###### &nbsp;&nbsp;  [Hierarchie des fichiers](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#hierarchie-des-fichiers)
+###### &nbsp;&nbsp;  [Hiérarchie des fichiers](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#hiérarchie-des-fichiers)
 ###### &nbsp;&nbsp;  [Pages de l'application](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#pages-de-lapplication)
 
 #### [Permissions](https://github.com/SamChaps/researchspace/wiki/Permissions)
