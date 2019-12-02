@@ -26,7 +26,6 @@ Cet entrepôt de données contient la majorité des données, notamment les onto
       sparql:query-endpoint <http://localhost:10080/blazegraph/sparql>
     ];
   rdfs:label "Default HTTP SPARQL Repository" .
-
 ```
 
 ## Entrepôt *assets*
