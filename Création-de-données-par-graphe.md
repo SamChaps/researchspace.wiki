@@ -1,1 +1,1 @@
-[Création d'entités à partir de graphes](#création-dentités-à-partir-de-graphes)
+[Création d'entités à partir de graphes](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-graphes)
