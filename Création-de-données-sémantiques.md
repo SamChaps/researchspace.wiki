@@ -3,7 +3,7 @@ La création de données sémantiques n’a jamais été aussi facile qu’avec 
 * [Création de formulaires](#création-de-formulaires)
 * [Création d'entités](#création-dentités)
     * [Création d'entités à partir de formulaires](#création-dentités-à-partir-de-formulaires)
-    * [Démo : Création d’un objet fabriqué par l’homme]
+    * [Démo : Création d’un objet fabriqué par l’homme](#démo-création-dun-objet-fabriqué-par-lhomme)
     * [Création d'entités à partir de graphes](#création-dentités-à-partir-de-graphes)
 
 ## Création de formulaires
