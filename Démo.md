@@ -11,6 +11,6 @@ L’onglet _Informations générales_ permet de saisir les informations de base 
 
 L’onglet _Composant_, quant à elle, permet l’ajout de composantes formant l’objet.
 
-![Démo onglet Composant](https://github.com/SamChaps/researchspace/wiki/images/hercules_demo_formulaire_composant.jpg)
+![Démo onglet Composant](https://github.com/SamChaps/researchspace/wiki/images/hercules_demo_formulaire_composantes.jpg)
 
 Les captures d’écrans ci-dessus démontrent une utilisation possible de cette fonctionnalité en ajoutant une hachette historique fictive.
