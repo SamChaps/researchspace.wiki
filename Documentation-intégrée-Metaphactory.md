@@ -1,1 +1,0 @@
-Résumé + lien vers https://wikidata.metaphacts.com/resource/Help:Start + localhost
