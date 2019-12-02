@@ -3,6 +3,7 @@ La création de données sémantiques n’a jamais été aussi facile qu’avec 
 * [Création de formulaires](#création-de-formulaires)
 * [Création d'entités](#création-dentités)
     * [Création d'entités à partir de formulaires](#création-dentités-à-partir-de-formulaires)
+    * [Démo : Création d’un objet fabriqué par l’homme]
     * [Création d'entités à partir de graphes](#création-dentités-à-partir-de-graphes)
 
 ## Création de formulaires
@@ -43,6 +44,21 @@ Une fois dans le formulaire, vous n'avez qu'à compléter les champs requis afin
 Une fois confirmé, vous serez redirigé vers l’entité en question dans le but de permettre sa visualisation.
 
 ![Exemple de marteau créé](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_de_donnees_marteau_exemple.jpg)
+
+L'onglet Démo permet d'explorer certaines des fonctionnalités disponible par la plateforme Hercules sans nécessairement avoir besoins d'être connecté à une compte. Pour le moment, seule la création d’un objet fabriqué par l’homme est accessible sous l’onglet Démo.
+
+### Démo : Création d’un objet fabriqué par l’homme
+Cette fonctionnalité démontre la capacité qu’à la plateforme à utiliser des formulaires afin de simplifier l’entrée de données. En effet, grâce à ce formulaire, il est possible de créer une instance d’un objet fabriqué par l’homme (Man-Made Object). Il ne suffit que de compléter les champs demandés par le formulaire afin de créer une entité. Deux onglets sont disponibles permettant une saisie personnalisée ; 
+
+L’onglet _Informations générales_ permet de saisir les informations de base concernant.
+
+![Démo onglet Informations générales](https://github.com/SamChaps/researchspace/wiki/images/hercules_demo_formulaire_informations_generales.jpg)
+
+L’onglet _Composant_, quant à elle, permet l’ajout de composantes formant l’objet.
+
+![Démo onglet Composant](https://github.com/SamChaps/researchspace/wiki/images/hercules_demo_formulaire_composantes.jpg)
+
+Les captures d’écrans ci-dessus démontrent une utilisation possible de cette fonctionnalité en ajoutant une hachette historique fictive.
 
 ### Création d'entités à partir de graphes
 
