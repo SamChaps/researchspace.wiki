@@ -1,4 +1,10 @@
-Les entrepôts de données peuvent être configurés par le biais de l'interface utilisateur
+Initialement, les trois entrepôts suivants sont définis:
+* [Utilisateurs](#utilisateurs)
+* [Rôles](#rôles) 
+
+Ces entrepôts de données peuvent être configurés par le biais de l'interface utilisateur. L'image suivante indique comment y parvenir:
+IMAGE
+ 
 Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Repositories Configuration*
 
 ## Entrepôt par défaut
