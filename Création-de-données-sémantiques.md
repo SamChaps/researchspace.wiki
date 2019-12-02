@@ -60,7 +60,7 @@ Pour finaliser la création la nouvelle entité, il suffit de remplir le formula
 
 ![Création d'une nouvelle entité, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/2.png)
 
-Pour commencer l'ajout d'un nouveau lien vers une nouvelle entité, il suffit de cliquer sur l'icône `:electric_plug:` et de glisser le curseur vers l'emplacement de la nouvelle entité.
+Pour commencer l'ajout d'un nouveau lien vers une nouvelle entité, il suffit de cliquer sur l'icône :electric_plug: et de glisser le curseur vers l'emplacement de la nouvelle entité.
 
 ![Ajout d'un nouveau lien vers une nouvelle entité, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/3.png)
 
@@ -72,7 +72,7 @@ Pour finaliser la création de la nouvelle entité, il suffit de remplir le form
 
 ![Ajout d'un nouveau lien vers une nouvelle entité, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/5.png)
 
-Pour commencer l'ajout d'un nouveau lien vers une entité existente, il suffit de cliquer sur l'icône `:electric_plug:` et de glisser le curseur vers l'emplacement de l'entité existente.
+Pour commencer l'ajout d'un nouveau lien vers une entité existente, il suffit de cliquer sur l'icône :electric_plug: et de glisser le curseur vers l'emplacement de l'entité existente.
 
 ![Ajout d'un nouveau lien vers une entité existente, Graphes](https://github.com/SamChaps/researchspace/wiki/images/authoring_diagram/6.png)
 
