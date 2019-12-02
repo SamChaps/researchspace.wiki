@@ -9,7 +9,8 @@
 ###### &nbsp;&nbsp; [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-de-formulaires)
 ###### &nbsp;&nbsp; [Création d'entités à partir de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-formulaires)
 ###### &nbsp;&nbsp; [Création d'entités à partir de graphes](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-graphes)
-#### [Démo](https://github.com/SamChaps/researchspace/wiki/Démo)
+###### &nbsp;&nbsp; [Démo : Création d’un objet fabriqué par l’homme](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#démo-création-dun-objet-fabriqué-par-lhomme)
+
 #### [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s)
 ###### &nbsp;&nbsp; [Par IRI](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#Par-IRI)
 ###### &nbsp;&nbsp; [Par mots clés](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#Par-mots-clés)
