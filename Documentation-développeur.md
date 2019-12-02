@@ -1,7 +1,5 @@
 #### [Documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée)
 #### [Organisation de la solution](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution)
-###### Templates
-###### Pages
 #### [Internationalisation i18n](https://github.com/SamChaps/researchspace/wiki/Internationalisation-i18n)
 #### [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
 #### [Permissions](https://github.com/SamChaps/researchspace/wiki/Permissions)
