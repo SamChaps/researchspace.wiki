@@ -2,7 +2,7 @@ La création de données sémantiques n’a jamais été aussi facile qu’avec 
 
 * [Création de formulaires](#création-de-formulaires)
 * [Création d'entités](#création-dentités) 
-* [À partir de formulaires](#À-partir-de-formulaires)
+* [À partir de formulaires](#à-partir-de-formulaires)
 * [À partir de graphes](#%C3%80-partir-de-graphes)
 
 ## Création de formulaires
