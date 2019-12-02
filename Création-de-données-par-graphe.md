@@ -4,5 +4,5 @@ Cette page est présentement spécifique à la création d'entité de type `Chos
 
 Pour chaque type d'entité à supporter, il est nécessaire de créer un formulaire sémantique `<semantic-form>`. Ce formulaire sémantique définit comment les entités de ce type doivent se faire créer. Le formulaire doit comprendre un élément `<ontodia-entity-metadata>` qui défini l'iri du type de l'entité, l'iri du [modèle de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) du label et l'iri du [modèle de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance) du type.
 
-Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée), notamment dans la section Ontodia Diagram Component.
+Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée), notamment dans la section _Ontodia Diagram Component_.
 
