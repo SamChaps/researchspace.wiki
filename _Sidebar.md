@@ -15,7 +15,6 @@
 ###### &nbsp;&nbsp; [Documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-intégrée)
 ###### &nbsp;&nbsp; [Organisation de la solution](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution)
 ###### &nbsp;&nbsp; [Permissions](https://github.com/SamChaps/researchspace/wiki/Permissions)
-(https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution)
 ###### &nbsp;&nbsp; [Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/Entrep%C3%B4ts-de-donn%C3%A9es)
 ###### &nbsp;&nbsp; [Recherche sémantique](https://github.com/SamChaps/researchspace/wiki/Recherche-sémantique)
 ###### &nbsp;&nbsp; [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
