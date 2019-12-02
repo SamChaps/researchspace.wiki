@@ -9,7 +9,7 @@
 ###### &nbsp;&nbsp; [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-de-formulaires)
 ###### &nbsp;&nbsp; [Création d'entités](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités)
 ###### &nbsp;&nbsp;&nbsp;&nbsp; [_À partir de formulaires_](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#À-partir-de-formulaires)
-###### &nbsp;&nbsp;&nbsp;&nbsp; [_À partir de graphes_](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#À-partir-de-graphes)
+###### &nbsp;&nbsp;&nbsp;&nbsp; [_À partir de graphes_](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#%C3%80-partir-de-graphes)
 #### [Démo](https://github.com/SamChaps/researchspace/wiki/Démo)
 #### [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s)
 ###### &nbsp;&nbsp; [Par IRI](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entit%C3%A9s#Par-IRI)
