@@ -9,7 +9,7 @@ D'abord, la barre de navigation permet d'accéder aux sections principales de la
 
 ![barre de navigation](https://github.com/SamChaps/researchspace/wiki/images/hercules_menu.jpg)
 
-* [_Démo_](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#démo-création-dun-objet-fabriqué-par-lhomme) permet d'accéder à la démonstration de la création d’un objet fabriqué par l’homme.
+* [_Démo_](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#démo-création-dun-objet-fabriqué-par-lhomme) permet d'accéder à la démonstration de la création d’un objet fabriqué par l’homme à l'aide d'un formulaire prévu à cet effet.
 
 * [_Tableau de bord_](#Tableau-de-bord) représente le point d'accès principale aux fonctionnalités de la plateforme.
 
