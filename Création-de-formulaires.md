@@ -13,4 +13,4 @@ Ensuite, l'utilisateur doit ajouter des champs d'entrées au formulaire. Les typ
 ## Affichage d'un formulaire
 Une fois généré, un [gabarit](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#gabarit-dentit%C3%A9es) pour les entités de type *Form*, une classe de l'ontologie de métadonnée discutée ci-haut, est utilisé pour afficher le formulaire. Ce [gabarit](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#page-gabarit), `path/to/project/researchspace/app/data/templates/http%3A%2F%2Fwww.hercules.gouv.qc.ca%2Fresource%2FForms%2FCreation.html`, fait usage de `semantic-query` afin de récupérer toutes les métadonnées du formulaires, et d'afficher les champs d'entrée du formulaire correctement selon la représentation générée du formulaire.
 
-# Création de formulaire manuelle par *HTML*
+# Création manuelle de formulaire par *HTML*
