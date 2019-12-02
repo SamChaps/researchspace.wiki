@@ -1,3 +1,8 @@
+La création de formulaires peut s'effectuer des deux façons suivantes:
+* [Outil de création de formulaires](#outil-de-création-de-formulaires)
+    * [Entrepôt _assets_](#entrepôt-assets) 
+* [Entrepôt de test](#entrepôt-de-test) 
+
 ## Outil de création de formulaires
 Un outil a été développé afin de faciliter la création de formulaires sans devoir développer un formulaire sous format *HTML*. Les détails de son utilisation sont détaillés la section [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#cr%C3%A9ation-de-formulaires) de la documentation usager.
 
