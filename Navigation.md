@@ -35,9 +35,9 @@ Ensuite, le tableau de bord permet d'accéder aux fonctionnalités principales d
 
 ![tableau de bord](https://github.com/SamChaps/researchspace/wiki/images/hercules_tableau_bord.jpg)
 
-* La section _Activités récentes_ contient les dernières activités effectués par les utilisateurs dont l'ajout de formulaires, de modèles de connaissances, de récits sémantiques et d'images.
+* La section _Activités récentes_ contient les dernières activités effectuées par les utilisateurs dont l'ajout de formulaires, de modèles de connaissances, de récits sémantiques et d'images.
 
-* La section _Création et modification_ qui dirige vers les pages d'ajout de formulaires, d'ajout d'entité par graphe et de d'ajout de récits sémantiques.
+* La section _Création et modification_ qui dirige vers les pages d'ajout de formulaires, d'ajout d'entité par graphe et d'ajout de récits sémantiques.
 
 * La section _Données_ qui dirige vers les pages de téléchargement de données sémantiques, d'ajout de modèles de connaissances et d'images.
 
