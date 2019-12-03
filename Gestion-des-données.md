@@ -1,4 +1,4 @@
-Puisque le but principal d’Hercules consiste à fournir une plateforme pour les données culturelles du Québec, il est alors impératif d’être en mesure d’importer, d’exporter et de supprimer les données : 
+Puisque le but principal d’__Hercules__ consiste à fournir une plateforme pour les données culturelles du Québec, il est alors impératif d’être en mesure d’importer, d’exporter et de supprimer les données : 
 * [Importation](#importation)
 * [Exportation](#exportation) 
 * [Suppression](#suppression)
