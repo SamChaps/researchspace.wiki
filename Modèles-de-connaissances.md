@@ -1,3 +1,8 @@
+Les actions relatives aux modèles de connaissances sont les suivantes : 
+
+* [Création de modèles de connaissances](#création-de-modèles-de-connaissances)
+* [Importation/Exportation de modèles de connaissances](#importationexportation-de-modèles-de-connaissances)
+
 ## Création de modèles de connaissances
 Les modèles de connaissances définissent une abstraction sur les connaissances de l'ontologie en spécifiant des gabarits complexes d'insertion, de sélection et de suppression de données.  
 
