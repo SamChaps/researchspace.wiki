@@ -3,7 +3,7 @@ Initialement, les trois entrepôts suivants sont définis:
 * [Entrepôt _assets_](#entrepôt-assets) 
 * [Entrepôt de test](#entrepôt-de-test) 
 
-Ces entrepôts de données peuvent être configurés par le biais de l'interface utilisateur. L'image suivante indique comment y parvenir:
+Ces entrepôts de données peuvent être configurés par le biais de l'interface utilisateur. L'image suivante indique comment y parvenir :
 ![Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/images/hercules_administration_entrepot_de_donnees.jpg)
  
 Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Repositories Configuration*
