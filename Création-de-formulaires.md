@@ -27,3 +27,5 @@ Une fois généré, un [gabarit](https://github.com/SamChaps/researchspace/wiki/
 
 ## Création manuelle de formulaires par *HTML*
 Il est aussi possible de créer un formulaire en *HTML*, c'est-à-dire sans l'outil de création de formulaires qui ne sert qu'à permettre à des utilisateurs sans aucune connaissance préalables en *HTML* de tout de même pouvoir créer des formulaires simples. Cependant, cet outil comporte des limitations, comme mentionné [ci-haut](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-formulaires#cr%C3%A9ation-du-formulaire). Le formulaire de la démo, soit le fichier `path/to/project/researchspace/app/data/templates/http%3A%2F%2Fwww.hercules.gouv.qc.ca%2Fresource%2FForm.html` est un bon exemple de départ. Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Semantic Form*.
+
+[sauce](researchspace/app/data/templates/http%3A%2F%2Fwww.hercules.gouv.qc.ca%2Fresource%2FForm.html)
