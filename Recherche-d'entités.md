@@ -17,7 +17,7 @@ Voici comment accéder à la recherche par mots clés à partir de la barre de n
 
 ![par mots clés](https://github.com/SamChaps/researchspace/wiki/images/hercules_recherche_simple.jpg)
 
-Maintenant, une fois sur la page d'accueil, il suffit d'écrire les mots clés associés à la propriété _rdfs:label_ pour obtenir tous les entités, classes ou propriétés correspondantes.
+Maintenant, une fois sur la page d'accueil, il suffit d'écrire les mots clés associés à la propriété _rdfs:label_ pour obtenir toutes les entités, classes ou propriétés correspondantes.
 
 ![mots clés](https://github.com/SamChaps/researchspace/wiki/images/hercules_mots_cles.jpg)
 
@@ -26,6 +26,6 @@ Voici comment accéder à la recherche par conditions sémantiques à partir de 
  
 ![par conditions sémantiques](https://github.com/SamChaps/researchspace/wiki/images/hercules_recherche_avancee.jpg)
 
-Maintenant, une fois sur la page de recherche par conditions sémantiques, il suffit de choisir d'abord l'entité cherchée à gauche. Ensuite, il faut choisir l'entité relié à la celle cherchée. Finalement, il faut choisir la relation entre ces deux entités et compléter le champ d'entrée proposé.
+Maintenant, une fois sur la page de recherche par conditions sémantiques, il suffit de choisir d'abord l'entité cherchée à gauche. Ensuite, il faut choisir l'entité reliée à celle recherchée. Finalement, il faut choisir la relation entre ces deux entités et compléter le champ d'entrée proposé.
 
 ![conditions](https://github.com/SamChaps/researchspace/wiki/images/hercules_conditions.jpg)
