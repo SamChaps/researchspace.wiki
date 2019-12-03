@@ -19,4 +19,4 @@ Plus d'informations à ce sujet se trouve dans la [documentation intégrée](htt
 
 ## Importation/Exportation de modèles de connaissances
 La plateforme permet d'importer ou d'exporter les modèles de connaissances présentement définis dans la plateforme. La figure suivante indique les boutons permettant ces actions:
-![Importation/Exportation](hercules_modeles_connaissances_importation_exportation.jpg)
+![Importation/Exportation](https://github.com/SamChaps/researchspace/wiki/images/hercules_modeles_connaissances_importation_exportation.jpg)
