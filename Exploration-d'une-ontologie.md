@@ -6,7 +6,7 @@ Une fois dans la page _Ontologies_, il est possible de sélectionner l'ontologie
 
 ![ontologie](https://github.com/SamChaps/researchspace/wiki/images/hercules_ontologies.jpg)
 
-Après, il est aussi possible de voir la structure hiérarchique de l'ontologie en cliquant sur une des classes visibles. On peut y voir les sous-classes, les super-classes, les propriétés ayant la classe pour domaine, les propriétés ayant la classe pour _range_.
+Après, il est aussi possible de voir la structure hiérarchique de l'ontologie en cliquant sur une des classes visibles. On peut y voir les sous-classes, les super-classes, les propriétés ayant la classe pour domaine ainsi que les propriétés ayant la classe pour _range_.
 
 ![ontologie](https://github.com/SamChaps/researchspace/wiki/images/hercules_classe.jpg)
 
