@@ -20,7 +20,7 @@ $value <http://www.cidoc-crm.org/cidoc-crm/P108_has_produced> $subject .
 ```
 Une relation bidirectionnelle entre l'évènement de production et l'objet produit sera donc effectuée lors de l'utilisation de ce modèle de connaissances dans un graphe ou dans un formulaire.
 
-Il est à noter qu'afin de ne pas compromettre le bon fonctionnement de la fonctionnalité de [création d'entité par graphe](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#cr%C3%A9ation-dentit%C3%A9s-%C3%A0-partir-de-graphes), les champs _Insert Pattern_, _Select Pattern_ et _Delete Pattern_ des modèles de connaissances doivent nécessairement être définis.
+Il est à noter qu'afin de ne pas compromettre le bon fonctionnement de la fonctionnalité de [création d'entités par graphe](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#cr%C3%A9ation-dentit%C3%A9s-%C3%A0-partir-de-graphes), les champs _Insert Pattern_, _Select Pattern_ et _Delete Pattern_ des modèles de connaissances doivent nécessairement être définis.
 
 Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Input / Authoring Components*. 
 
