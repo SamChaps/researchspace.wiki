@@ -1,6 +1,6 @@
 La configuration des rôles et des permissions qu'ils accordent se trouve dans le fichier **shiro.ini**, situé au chemin relatif à la racine du projet suivant: `path/to/project/metaphacts-platform/app/config/shiro.ini`
 
-Ce fichier de configuration contient les éléments de configuration des deux catégories suivantes:
+Ce fichier de configuration contient les éléments de configuration des deux catégories suivantes :
 
 * [Utilisateurs](#utilisateurs)
 * [Rôles](#rôles)
