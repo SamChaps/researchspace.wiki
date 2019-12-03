@@ -29,7 +29,7 @@ Cet entrepôt de données contient la majorité des données, notamment les onto
 ```
 
 ## Entrepôt *assets*
-Cet entrepôt de données contient toutes les déclaration des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante peut être utilisée:
+Cet entrepôt de données contient toutes les déclarations des [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance). La configuration suivante peut être utilisée:
 
 ```
 @prefix proxy: <http://www.openrdf.org/config/repository/proxy#> .
