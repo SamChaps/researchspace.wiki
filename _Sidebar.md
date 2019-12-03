@@ -4,7 +4,7 @@
 ###### &nbsp;&nbsp; [Navigation](https://github.com/SamChaps/researchspace/wiki/Navigation)
 ###### &nbsp;&nbsp; [Gestion des données](https://github.com/SamChaps/researchspace/wiki/Gestion-des-données)
 ###### &nbsp;&nbsp; [Ontologie](https://github.com/SamChaps/researchspace/wiki/Exploration-d'une-ontologie)
-###### &nbsp;&nbsp; [Modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Création-de-modèles-de-connaissance)
+###### &nbsp;&nbsp; [Modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/Mod%C3%A8les-de-connaissances)
 ###### &nbsp;&nbsp; [Données sémantiques](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques)
 ###### &nbsp;&nbsp; [Recherche d'entités](https://github.com/SamChaps/researchspace/wiki/Recherche-d'entités)
 ###### &nbsp;&nbsp; [Récits sémantiques](https://github.com/SamChaps/researchspace/wiki/Création-de-récits-sémantiques)
