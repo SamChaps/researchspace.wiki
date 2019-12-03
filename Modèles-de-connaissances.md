@@ -18,3 +18,5 @@ Une relation bidirectionnelle entre l'évènement de production et l'objet produ
 Plus d'informations à ce sujet se trouve dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Input / Authoring Components*. 
 
 ## Importation/Exportation de modèles de connaissances
+La plateforme permet d'importer ou d'exporter les modèles de connaissances présentement définis dans la plateforme. La figure suivante indique les boutons permettant ces actions:
+![Importation/Exportation](hercules_modeles_connaissances_importation_exportation.jpg)
