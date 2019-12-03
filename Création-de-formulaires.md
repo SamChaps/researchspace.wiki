@@ -1,3 +1,10 @@
+La création de formulaires peut s'effectuer des deux façons suivantes:
+* [Outil de création de formulaires](#outil-de-création-de-formulaires)
+    * [Représentation d'un formulaire](#représentation-dun-formulaire) 
+    * [Création du formulaire](#création-du-formulaire) 
+    * [Affichage du formulaire](#affichage-dun-formulaire) 
+* [Création manuelle de formulaires par _HTML_](#création-manuelle-de-formulaires-par-html) 
+
 ## Outil de création de formulaires
 Un outil a été développé afin de faciliter la création de formulaires sans devoir développer un formulaire sous format *HTML*. Les détails de son utilisation sont détaillés la section [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques#cr%C3%A9ation-de-formulaires) de la documentation usager.
 
@@ -18,5 +25,5 @@ Les [modèles de connaissances](https://github.com/SamChaps/researchspace/wiki/C
 Une fois généré, un [gabarit](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#gabarit-dentit%C3%A9es) pour les entités de type *Form*, une classe de l'ontologie de métadonnée discutée ci-haut, est utilisé pour afficher le formulaire. Ce [gabarit](https://github.com/SamChaps/researchspace/wiki/Organisation-de-la-solution#page-gabarit), `path/to/project/researchspace/app/data/templates/http%3A%2F%2Fwww.hercules.gouv.qc.ca%2Fresource%2FForms%2FCreation.html`, fait usage de `semantic-query` afin de récupérer toutes les métadonnées du formulaires, et d'afficher les champs d'entrée du formulaire correctement selon la représentation générée du formulaire. L'image suivante illustre un exemple de formulaire généré par cet outil:
 ![Affichage formulaire](https://github.com/SamChaps/researchspace/wiki/images/hercules_creation_de_donnees_marteau.jpg)
 
-## Création manuelle de formulaire par *HTML*
+## Création manuelle de formulaires par *HTML*
 Il est aussi possible de créer un formulaire en *HTML*, c'est-à-dire sans l'outil de création de formulaire qui ne sert qu'à permettre à des utilisateurs sans aucune connaissances préalables en *HTML* de tout de même pouvoir créer des formulaires simples. Cependant, cet outil comporte des limitations, comme mentionné [ci-haut](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-formulaires#cr%C3%A9ation-du-formulaire). Le formulaire de la démo, soit le fichier `path/to/project/researchspace/app/data/templates/http%3A%2F%2Fwww.hercules.gouv.qc.ca%2Fresource%2FForm.html` est un bon exemple de départ. Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Semantic Form*.

@@ -1,9 +1,10 @@
 Initialement, les trois entrepôts suivants sont définis:
-* [Utilisateurs](#utilisateurs)
-* [Rôles](#rôles) 
+* [Entrepôt par défaut](#entrepôt-par-défaut)
+* [Entrepôt _assets_](#entrepôt-assets) 
+* [Entrepôt de test](#entrepôt-de-test) 
 
 Ces entrepôts de données peuvent être configurés par le biais de l'interface utilisateur. L'image suivante indique comment y parvenir:
-IMAGE
+![Entrepôts de données](https://github.com/SamChaps/researchspace/wiki/images/hercules_administration_entrepot_de_donnees.jpg)
  
 Plus d'informations à ce sujet se trouvent dans la [documentation intégrée](https://github.com/SamChaps/researchspace/wiki/Documentation-int%C3%A9gr%C3%A9e), notamment dans la section *Data Repositories Configuration*
 
@@ -25,7 +26,6 @@ Cet entrepôt de données contient la majorité des données, notamment les onto
       sparql:query-endpoint <http://localhost:10080/blazegraph/sparql>
     ];
   rdfs:label "Default HTTP SPARQL Repository" .
-
 ```
 
 ## Entrepôt *assets*
