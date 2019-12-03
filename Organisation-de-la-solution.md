@@ -1,4 +1,4 @@
-L'organisation de la solution peut être résumée selon les éléments suivants:
+L'organisation de la solution peut être résumée selon les éléments suivants :
 
 * [Hiérarchie des fichiers](#hiérarchie-des-fichiers)
 * [Pages de l'application](#pages-de-lapplication)
