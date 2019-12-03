@@ -7,7 +7,7 @@
 ###### &nbsp;&nbsp; [Exportation](https://github.com/SamChaps/researchspace/wiki/Gestion-des-données#exportation)
 ###### &nbsp;&nbsp; [Suppression](https://github.com/SamChaps/researchspace/wiki/Gestion-des-données#suppression)
 #### [Exploration d'une ontologie](https://github.com/SamChaps/researchspace/wiki/Exploration-d'une-ontologie)
-#### [Création de modèles de connaissance](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-mod%C3%A8les-de-connaissance)
+#### [Modèles de connaissance](https://github.com/SamChaps/researchspace/wiki/Mod%C3%A8les-de-connaissances)
 #### [Création de données sémantiques](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-s%C3%A9mantiques)
 ###### &nbsp;&nbsp; [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-de-formulaires)
 ###### &nbsp;&nbsp; [Création d'entités à partir de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-données-sémantiques#création-dentités-à-partir-de-formulaires)
