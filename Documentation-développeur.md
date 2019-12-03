@@ -17,7 +17,7 @@
 
 #### [Création de formulaires](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires)
 ###### &nbsp;&nbsp;  [Outil de création de formulaires](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-formulaires#outil-de-cr%C3%A9ation-de-formulaires)
-###### &nbsp;&nbsp;  [Création manuelle de formulaire par _HTML_](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires#création-manuelle-de-formulaires-par-html)
+###### &nbsp;&nbsp;  [Création manuelle de formulaires par _HTML_](https://github.com/SamChaps/researchspace/wiki/Création-de-formulaires#création-manuelle-de-formulaires-par-html)
 
 #### [Création de données par graphe](https://github.com/SamChaps/researchspace/wiki/Cr%C3%A9ation-de-donn%C3%A9es-par-graphe)
 #### [Internationalisation i18n](https://github.com/SamChaps/researchspace/wiki/Internationalisation-i18n)
